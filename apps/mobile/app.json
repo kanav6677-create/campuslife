@@ -1,0 +1,10 @@
+{
+  "expo": {
+    "name": "Campus Opportunities Engine",
+    "slug": "campus-opportunities-engine",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "assetBundlePatterns": ["**/*"]
+  }
+}
